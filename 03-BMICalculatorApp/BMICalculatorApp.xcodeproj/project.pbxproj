@@ -1,0 +1,250 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F5F38405DE8F1375D5A2DF12 /* BMICalculatorAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68C3C6C3D3399F0EF88ABDB9 /* BMICalculatorAppApp.swift */; };
+		8EE4FF2131E654B90BFB6818 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FEE1AF0B11C25EAACDAA403 /* ContentView.swift */; };
+		5A782061154CA7E348F1A1C5 /* BMICalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0A8CEB403FB4235B8F25347 /* BMICalculator.swift */; };
+		1FF1EBC5F66966B44A464936 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 31224A7151FB7C4F22885647 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		68C3C6C3D3399F0EF88ABDB9 /* BMICalculatorAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BMICalculatorAppApp.swift; sourceTree = "<group>"; };
+		2FEE1AF0B11C25EAACDAA403 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		E0A8CEB403FB4235B8F25347 /* BMICalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BMICalculator.swift; sourceTree = "<group>"; };
+		31224A7151FB7C4F22885647 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		20149F2FBBB5E9E14A225094 /* BMICalculatorApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BMICalculatorApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3163C009BE18E8331D47FC7E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		59026E724C80CF7BE20C27B1 = {
+			isa = PBXGroup;
+			children = (
+				AEA7F2D331033C3953F7A2F7 /* BMICalculatorApp */,
+				EFAF51FA5499CF6787ABEC6D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AEA7F2D331033C3953F7A2F7 /* BMICalculatorApp */ = {
+			isa = PBXGroup;
+			children = (
+				68C3C6C3D3399F0EF88ABDB9 /* BMICalculatorAppApp.swift */,
+				2FEE1AF0B11C25EAACDAA403 /* ContentView.swift */,
+				E0A8CEB403FB4235B8F25347 /* BMICalculator.swift */,
+				31224A7151FB7C4F22885647 /* Assets.xcassets */,
+			);
+			path = BMICalculatorApp;
+			sourceTree = "<group>";
+		};
+		EFAF51FA5499CF6787ABEC6D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				20149F2FBBB5E9E14A225094 /* BMICalculatorApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6CB23BCE8D3A6B1331FDEC2D /* BMICalculatorApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 07B36C917590E900D8ECFCC9 /* Build configuration list for PBXNativeTarget "BMICalculatorApp" */;
+			buildPhases = (
+				9B4F0625CB8FEADA460491BD /* Sources */,
+				3163C009BE18E8331D47FC7E /* Frameworks */,
+				18091D5AACE105E2B6A2E20B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BMICalculatorApp;
+			productName = BMICalculatorApp;
+			productReference = 20149F2FBBB5E9E14A225094 /* BMICalculatorApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CE6762701BCF48B2199B6060 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					6CB23BCE8D3A6B1331FDEC2D = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 9DF3CCE5B08BF3ACA15FC6C8 /* Build configuration list for PBXProject "BMICalculatorApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 59026E724C80CF7BE20C27B1;
+			productRefGroup = EFAF51FA5499CF6787ABEC6D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6CB23BCE8D3A6B1331FDEC2D /* BMICalculatorApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		18091D5AACE105E2B6A2E20B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1FF1EBC5F66966B44A464936 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9B4F0625CB8FEADA460491BD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F5F38405DE8F1375D5A2DF12 /* BMICalculatorAppApp.swift in Sources */,
+				8EE4FF2131E654B90BFB6818 /* ContentView.swift in Sources */,
+				5A782061154CA7E348F1A1C5 /* BMICalculator.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1FACBF49BFC739ACE8BD587C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		03A017AF41BC7016AC3DEF82 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		2E9A9612BCFC762A05791C8B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sun.bmicalculatorapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+			};
+			name = Debug;
+		};
+		2F7706F54316A32418367F51 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sun.bmicalculatorapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9DF3CCE5B08BF3ACA15FC6C8 /* Build configuration list for PBXProject "BMICalculatorApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1FACBF49BFC739ACE8BD587C /* Debug */,
+				03A017AF41BC7016AC3DEF82 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		07B36C917590E900D8ECFCC9 /* Build configuration list for PBXNativeTarget "BMICalculatorApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2E9A9612BCFC762A05791C8B /* Debug */,
+				2F7706F54316A32418367F51 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = CE6762701BCF48B2199B6060 /* Project object */;
+}
